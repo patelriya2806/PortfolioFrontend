@@ -1,0 +1,45 @@
+.skill-card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 28px;
+  height: 100%;
+  transition: all 0.35s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.6);
+  border-color: rgba(56, 189, 248, 0.6);
+}
+
+.skill-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.skill-title::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 8px;
+  background: #38bdf8;
+  border-radius: 4px;
+}
+.skill-card:hover {
+  border-color: #38bdf899;
+}
+
+
+.skill-list {
+  list-style: none;
+  padding: 0;
+}
+
+.skill-list li {
+  color: #38bdf8;
+  padding: 6px 0;
+  font-size: 1rem;
+}

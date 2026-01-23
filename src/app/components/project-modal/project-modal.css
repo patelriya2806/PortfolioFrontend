@@ -1,0 +1,64 @@
+/* Backdrop — darker & softer */
+.custom-backdrop {
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+}
+
+/* Modal container */
+.custom-modal {
+  background: linear-gradient(
+    180deg,
+    #020617,
+    #020617
+  );
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+  color: #e5e7eb;
+}
+
+/* Title */
+.custom-modal .modal-title {
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* Description text */
+.modal-desc {
+  color: #9ca3af;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* Technologies list */
+.tech-list {
+  padding-left: 1rem;
+}
+
+.tech-list li {
+  color: #d1d5db;
+  font-size: 0.95rem;
+}
+
+.tech-list strong {
+  color: #f3f4f6;
+  font-weight: 500;
+}
+
+/* Footer buttons — neutral (no blue) */
+.modal-footer .btn {
+  border-radius: 12px;
+  padding: 8px 18px;
+  transition: all 0.3s ease;
+}
+
+.modal-footer .btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #e5e7eb;
+}
+
+.modal-footer .btn-outline-light:hover {
+  background: #e5e7eb;
+  color: #020617;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.25);
+}
