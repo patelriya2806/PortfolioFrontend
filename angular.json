@@ -15,6 +15,7 @@
       "architect": {
         "build": {
           "builder": "@angular/build:application",
+          
           "options": {
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
@@ -29,12 +30,10 @@
               "node_modules/bootstrap/dist/css/bootstrap.min.css",
               "node_modules/bootstrap-icons/font/bootstrap-icons.css"
             ],
-            "server": "src/main.server.ts",
-            "outputMode": "server",
-            "ssr": {
-              "entry": "src/server.ts"
-            }
+            "outputPath": "dist/portfolioFrontend",
+            "outputMode": "static"
           },
+
           "configurations": {
             "production": {
               "budgets": [
